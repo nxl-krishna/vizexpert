@@ -1,0 +1,315 @@
+{
+  "registration": {
+    "method": "silhouette_similarity",
+    "mean_edge_distance_px": 0.7256250381469727,
+    "scale": 1.01,
+    "rotation_degrees": 0,
+    "translation_small_px": [
+      -1.0,
+      1.0
+    ],
+    "status": "ok"
+  },
+  "counts": {
+    "present": 7,
+    "absent": 0,
+    "uncertain": 25
+  },
+  "parts": [
+    {
+      "name": "side_cover",
+      "pixel_value": 1,
+      "status": "present",
+      "boundary_support": 0.771875,
+      "template_support": 0.5672645739910314,
+      "combined_support": 0.6695697869955157,
+      "mask_pixels": 4333
+    },
+    {
+      "name": "box",
+      "pixel_value": 2,
+      "status": "present",
+      "boundary_support": 0.6552002583979328,
+      "template_support": 0.5248263006270124,
+      "combined_support": 0.5900132795124726,
+      "mask_pixels": 2672169
+    },
+    {
+      "name": "slanted_plate",
+      "pixel_value": 3,
+      "status": "uncertain",
+      "boundary_support": 0.0,
+      "template_support": 0.0,
+      "combined_support": 0.0,
+      "mask_pixels": 358
+    },
+    {
+      "name": "small_washer_2",
+      "pixel_value": 4,
+      "status": "present",
+      "boundary_support": 0.543859649122807,
+      "template_support": 0.6404494382022472,
+      "combined_support": 0.5921545436625271,
+      "mask_pixels": 700
+    },
+    {
+      "name": "small_washer_1",
+      "pixel_value": 5,
+      "status": "present",
+      "boundary_support": 0.6153846153846154,
+      "template_support": 0.5319148936170213,
+      "combined_support": 0.5736497545008183,
+      "mask_pixels": 531
+    },
+    {
+      "name": "large_washer_5",
+      "pixel_value": 6,
+      "status": "uncertain",
+      "boundary_support": 0.41596638655462187,
+      "template_support": 0.31596091205211724,
+      "combined_support": 0.36596364930336955,
+      "mask_pixels": 14443
+    },
+    {
+      "name": "large_washer_4",
+      "pixel_value": 7,
+      "status": "present",
+      "boundary_support": 0.3449612403100775,
+      "template_support": 0.47715736040609136,
+      "combined_support": 0.41105930035808447,
+      "mask_pixels": 25535
+    },
+    {
+      "name": "large_washer_3",
+      "pixel_value": 8,
+      "status": "uncertain",
+      "boundary_support": 0.23956043956043957,
+      "template_support": 0.47191011235955055,
+      "combined_support": 0.35573527595999505,
+      "mask_pixels": 12775
+    },
+    {
+      "name": "large_washer_2",
+      "pixel_value": 9,
+      "status": "present",
+      "boundary_support": 0.5738007380073801,
+      "template_support": 0.2974683544303797,
+      "combined_support": 0.43563454621887987,
+      "mask_pixels": 17200
+    },
+    {
+      "name": "large_washer_1",
+      "pixel_value": 10,
+      "status": "uncertain",
+      "boundary_support": 0.23478260869565218,
+      "template_support": 0.17192982456140352,
+      "combined_support": 0.20335621662852785,
+      "mask_pixels": 23418
+    },
+    {
+      "name": "M10_nuts_5",
+      "pixel_value": 11,
+      "status": "uncertain",
+      "boundary_support": 0.0,
+      "template_support": 0.0,
+      "combined_support": 0.0,
+      "mask_pixels": 291
+    },
+    {
+      "name": "M10_nuts_4",
+      "pixel_value": 12,
+      "status": "uncertain",
+      "boundary_support": 0.0,
+      "template_support": 0.0,
+      "combined_support": 0.0,
+      "mask_pixels": 211
+    },
+    {
+      "name": "M10_nuts_3",
+      "pixel_value": 13,
+      "status": "uncertain",
+      "boundary_support": 0.0,
+      "template_support": 0.0,
+      "combined_support": 0.0,
+      "mask_pixels": 199
+    },
+    {
+      "name": "M10_nuts_2",
+      "pixel_value": 14,
+      "status": "uncertain",
+      "boundary_support": 0.0,
+      "template_support": 0.0,
+      "combined_support": 0.0,
+      "mask_pixels": 72
+    },
+    {
+      "name": "M10_nuts_1",
+      "pixel_value": 15,
+      "status": "uncertain",
+      "boundary_support": 0.0,
+      "template_support": 0.0,
+      "combined_support": 0.0,
+      "mask_pixels": 105
+    },
+    {
+      "name": "M8_nuts_3",
+      "pixel_value": 16,
+      "status": "uncertain",
+      "boundary_support": 0.2544642857142857,
+      "template_support": 0.044444444444444446,
+      "combined_support": 0.14945436507936508,
+      "mask_pixels": 6916
+    },
+    {
+      "name": "M8_nuts_6",
+      "pixel_value": 17,
+      "status": "uncertain",
+      "boundary_support": 0.0,
+      "template_support": 0.0,
+      "combined_support": 0.0,
+      "mask_pixels": 267
+    },
+    {
+      "name": "M8_nuts_5",
+      "pixel_value": 18,
+      "status": "uncertain",
+      "boundary_support": 0.0,
+      "template_support": 0.0,
+      "combined_support": 0.0,
+      "mask_pixels": 114
+    },
+    {
+      "name": "M8_nuts_4",
+      "pixel_value": 19,
+      "status": "uncertain",
+      "boundary_support": 0.0,
+      "template_support": 0.0,
+      "combined_support": 0.0,
+      "mask_pixels": 84
+    },
+    {
+      "name": "M8_nuts_1",
+      "pixel_value": 20,
+      "status": "uncertain",
+      "boundary_support": 0.0,
+      "template_support": 0.0,
+      "combined_support": 0.0,
+      "mask_pixels": 394
+    },
+    {
+      "name": "M8_nuts_2",
+      "pixel_value": 21,
+      "status": "uncertain",
+      "boundary_support": 0.0,
+      "template_support": 0.0,
+      "combined_support": 0.0,
+      "mask_pixels": 109
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.019",
+      "pixel_value": 22,
+      "status": "uncertain",
+      "boundary_support": 0.33587786259541985,
+      "template_support": 0.23387096774193547,
+      "combined_support": 0.2848744151686777,
+      "mask_pixels": 20258
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.020",
+      "pixel_value": 23,
+      "status": "uncertain",
+      "boundary_support": 0.3554006968641115,
+      "template_support": 0.3902439024390244,
+      "combined_support": 0.372822299651568,
+      "mask_pixels": 24811
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.021",
+      "pixel_value": 24,
+      "status": "uncertain",
+      "boundary_support": 0.15714285714285714,
+      "template_support": 0.20728291316526612,
+      "combined_support": 0.18221288515406164,
+      "mask_pixels": 30763
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.017",
+      "pixel_value": 25,
+      "status": "uncertain",
+      "boundary_support": 0.10658307210031348,
+      "template_support": 0.24279835390946503,
+      "combined_support": 0.17469071300488925,
+      "mask_pixels": 31493
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.018",
+      "pixel_value": 26,
+      "status": "uncertain",
+      "boundary_support": 0.375,
+      "template_support": 0.3783783783783784,
+      "combined_support": 0.3766891891891892,
+      "mask_pixels": 20102
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.003",
+      "pixel_value": 27,
+      "status": "present",
+      "boundary_support": 0.875,
+      "template_support": 0.8333333333333334,
+      "combined_support": 0.8541666666666667,
+      "mask_pixels": 3107
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.004",
+      "pixel_value": 28,
+      "status": "uncertain",
+      "boundary_support": 0.0,
+      "template_support": 0.0,
+      "combined_support": 0.0,
+      "mask_pixels": 18
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.001",
+      "pixel_value": 29,
+      "status": "uncertain",
+      "boundary_support": 0.0,
+      "template_support": 0.0,
+      "combined_support": 0.0,
+      "mask_pixels": 0
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.002",
+      "pixel_value": 30,
+      "status": "uncertain",
+      "boundary_support": 0.0,
+      "template_support": 0.0,
+      "combined_support": 0.0,
+      "mask_pixels": 0
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.027",
+      "pixel_value": 31,
+      "status": "uncertain",
+      "boundary_support": 0.0,
+      "template_support": 0.0,
+      "combined_support": 0.0,
+      "mask_pixels": 0
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.028",
+      "pixel_value": 32,
+      "status": "uncertain",
+      "boundary_support": 0.4567901234567901,
+      "template_support": 0.0,
+      "combined_support": 0.22839506172839505,
+      "mask_pixels": 5565
+    }
+  ],
+  "thresholds": {
+    "present": 0.4,
+    "absent": 0.12,
+    "edge_tolerance_px": 8.0
+  },
+  "interpretation": "boundary_support and template_support are edge-match fractions, not probabilities. combined_support is their mean. Statuses are heuristic and must be checked against labeled images.",
+  "note": "Baseline edge-support heuristic. Validate thresholds and alignment against labeled real photos before operational use."
+}

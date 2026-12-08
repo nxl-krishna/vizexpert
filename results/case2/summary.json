@@ -1,0 +1,316 @@
+{
+  "registration": {
+    "method": "silhouette_similarity",
+    "mean_outline_distance_work_px": 1.0090426206588745,
+    "work_image_long_side": 600,
+    "scale": 0.99,
+    "rotation_degrees": 0,
+    "translation_small_px": [
+      0.0,
+      0.0
+    ],
+    "status": "ok"
+  },
+  "counts": {
+    "present": 8,
+    "absent": 2,
+    "uncertain": 22
+  },
+  "parts": [
+    {
+      "name": "Side cover 2",
+      "pixel_value": 1,
+      "status": "uncertain",
+      "boundary_support": 0.0,
+      "template_support": 0.0,
+      "combined_support": 0.0,
+      "mask_pixels": 0
+    },
+    {
+      "name": "Side cover-1",
+      "pixel_value": 2,
+      "status": "present",
+      "boundary_support": 0.4431818181818182,
+      "template_support": 0.36679174484052535,
+      "combined_support": 0.40498678151117173,
+      "mask_pixels": 543870
+    },
+    {
+      "name": "Large_washer-2",
+      "pixel_value": 3,
+      "status": "uncertain",
+      "boundary_support": 0.0,
+      "template_support": 0.0,
+      "combined_support": 0.0,
+      "mask_pixels": 0
+    },
+    {
+      "name": "Large_washer-3",
+      "pixel_value": 4,
+      "status": "uncertain",
+      "boundary_support": 0.0,
+      "template_support": 0.0,
+      "combined_support": 0.0,
+      "mask_pixels": 40
+    },
+    {
+      "name": "Large_washer-4",
+      "pixel_value": 5,
+      "status": "uncertain",
+      "boundary_support": 0.0,
+      "template_support": 0.0,
+      "combined_support": 0.0,
+      "mask_pixels": 37
+    },
+    {
+      "name": "Large_washer-5",
+      "pixel_value": 6,
+      "status": "uncertain",
+      "boundary_support": 0.0,
+      "template_support": 0.0,
+      "combined_support": 0.0,
+      "mask_pixels": 0
+    },
+    {
+      "name": "Large_washer-1",
+      "pixel_value": 7,
+      "status": "uncertain",
+      "boundary_support": 0.0,
+      "template_support": 0.0,
+      "combined_support": 0.0,
+      "mask_pixels": 58
+    },
+    {
+      "name": "Small_Washer_2",
+      "pixel_value": 8,
+      "status": "present",
+      "boundary_support": 0.8792710706150342,
+      "template_support": 0.900100908173562,
+      "combined_support": 0.8896859893942981,
+      "mask_pixels": 1513
+    },
+    {
+      "name": "Small_Washer_1",
+      "pixel_value": 9,
+      "status": "uncertain",
+      "boundary_support": 0.42402826855123676,
+      "template_support": 0.30919220055710306,
+      "combined_support": 0.3666102345541699,
+      "mask_pixels": 1000
+    },
+    {
+      "name": "Nuts_M10_5",
+      "pixel_value": 10,
+      "status": "uncertain",
+      "boundary_support": 0.0,
+      "template_support": 0.0,
+      "combined_support": 0.0,
+      "mask_pixels": 0
+    },
+    {
+      "name": "Nuts_M10_4",
+      "pixel_value": 11,
+      "status": "uncertain",
+      "boundary_support": 0.0,
+      "template_support": 0.0,
+      "combined_support": 0.0,
+      "mask_pixels": 24
+    },
+    {
+      "name": "Nuts_M10_3",
+      "pixel_value": 12,
+      "status": "uncertain",
+      "boundary_support": 0.0,
+      "template_support": 0.0,
+      "combined_support": 0.0,
+      "mask_pixels": 0
+    },
+    {
+      "name": "Nuts_M10_2",
+      "pixel_value": 13,
+      "status": "uncertain",
+      "boundary_support": 0.0,
+      "template_support": 0.0,
+      "combined_support": 0.0,
+      "mask_pixels": 0
+    },
+    {
+      "name": "Nuts_M10_1",
+      "pixel_value": 14,
+      "status": "uncertain",
+      "boundary_support": 0.0,
+      "template_support": 0.0,
+      "combined_support": 0.0,
+      "mask_pixels": 60
+    },
+    {
+      "name": "Bolts_M10_5",
+      "pixel_value": 15,
+      "status": "present",
+      "boundary_support": 0.6941176470588235,
+      "template_support": 0.651270207852194,
+      "combined_support": 0.6726939274555088,
+      "mask_pixels": 4292
+    },
+    {
+      "name": "Bolts_M10_4",
+      "pixel_value": 16,
+      "status": "present",
+      "boundary_support": 0.7845849802371542,
+      "template_support": 0.6836569579288025,
+      "combined_support": 0.7341209690829784,
+      "mask_pixels": 1746
+    },
+    {
+      "name": "Bolts_M10_3",
+      "pixel_value": 17,
+      "status": "uncertain",
+      "boundary_support": 0.48868778280542985,
+      "template_support": 0.0,
+      "combined_support": 0.24434389140271492,
+      "mask_pixels": 787
+    },
+    {
+      "name": "Bolts_M10_2",
+      "pixel_value": 18,
+      "status": "uncertain",
+      "boundary_support": 0.0,
+      "template_support": 0.0,
+      "combined_support": 0.0,
+      "mask_pixels": 0
+    },
+    {
+      "name": "Bolts_M10_1",
+      "pixel_value": 19,
+      "status": "uncertain",
+      "boundary_support": 0.3674418604651163,
+      "template_support": 0.36123348017621143,
+      "combined_support": 0.3643376703206639,
+      "mask_pixels": 4752
+    },
+    {
+      "name": "Nuts_M8_6",
+      "pixel_value": 20,
+      "status": "uncertain",
+      "boundary_support": 0.0,
+      "template_support": 0.0,
+      "combined_support": 0.0,
+      "mask_pixels": 0
+    },
+    {
+      "name": "Nuts_M8_5",
+      "pixel_value": 21,
+      "status": "uncertain",
+      "boundary_support": 0.0,
+      "template_support": 0.0,
+      "combined_support": 0.0,
+      "mask_pixels": 66
+    },
+    {
+      "name": "Nuts_M8_4",
+      "pixel_value": 22,
+      "status": "uncertain",
+      "boundary_support": 0.0,
+      "template_support": 0.0,
+      "combined_support": 0.0,
+      "mask_pixels": 122
+    },
+    {
+      "name": "Nuts_M8_3",
+      "pixel_value": 23,
+      "status": "uncertain",
+      "boundary_support": 0.0,
+      "template_support": 0.0,
+      "combined_support": 0.0,
+      "mask_pixels": 129
+    },
+    {
+      "name": "Nuts_M8_2",
+      "pixel_value": 24,
+      "status": "present",
+      "boundary_support": 0.7304216867469879,
+      "template_support": 0.8256880733944955,
+      "combined_support": 0.7780548800707416,
+      "mask_pixels": 2267
+    },
+    {
+      "name": "Nuts_M8_1",
+      "pixel_value": 25,
+      "status": "uncertain",
+      "boundary_support": 0.0,
+      "template_support": 0.0,
+      "combined_support": 0.0,
+      "mask_pixels": 30
+    },
+    {
+      "name": "Bolts_M8_6",
+      "pixel_value": 26,
+      "status": "uncertain",
+      "boundary_support": 0.0,
+      "template_support": 0.0,
+      "combined_support": 0.0,
+      "mask_pixels": 0
+    },
+    {
+      "name": "Bolts_M8_5",
+      "pixel_value": 27,
+      "status": "uncertain",
+      "boundary_support": 0.0,
+      "template_support": 0.0,
+      "combined_support": 0.0,
+      "mask_pixels": 0
+    },
+    {
+      "name": "Bolts_M8_4",
+      "pixel_value": 28,
+      "status": "present",
+      "boundary_support": 0.6392857142857142,
+      "template_support": 0.7146666666666667,
+      "combined_support": 0.6769761904761904,
+      "mask_pixels": 11937
+    },
+    {
+      "name": "Bolts_M8_3",
+      "pixel_value": 29,
+      "status": "present",
+      "boundary_support": 0.7017543859649122,
+      "template_support": 0.7224080267558528,
+      "combined_support": 0.7120812063603825,
+      "mask_pixels": 11617
+    },
+    {
+      "name": "Bolts_M8_2",
+      "pixel_value": 30,
+      "status": "absent",
+      "boundary_support": 0.14869888475836432,
+      "template_support": 0.06569343065693431,
+      "combined_support": 0.10719615770764931,
+      "mask_pixels": 12172
+    },
+    {
+      "name": "Bolts_M8_1",
+      "pixel_value": 31,
+      "status": "absent",
+      "boundary_support": 0.0,
+      "template_support": 0.0,
+      "combined_support": 0.0,
+      "mask_pixels": 12333
+    },
+    {
+      "name": "Box",
+      "pixel_value": 32,
+      "status": "present",
+      "boundary_support": 0.7490126382306477,
+      "template_support": 0.724487546837117,
+      "combined_support": 0.7367500925338824,
+      "mask_pixels": 1683406
+    }
+  ],
+  "thresholds": {
+    "present": 0.4,
+    "absent": 0.12,
+    "edge_tolerance_px": 8.0
+  },
+  "interpretation": "boundary_support and template_support are edge-match fractions, not probabilities. combined_support is their mean. Statuses are heuristic and must be checked against labeled images.",
+  "note": "Baseline edge-support heuristic. Validate thresholds and alignment against labeled real photos before operational use."
+}
